@@ -1,0 +1,61 @@
+/* Layout.css */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Header */
+.header {
+  background-color: #2d3e50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+.header .tagline {
+  font-size: 14px;
+  color: #d1d5db;
+  margin-top: 5px;
+}
+
+/* Body Layout */
+.body {
+  display: flex;
+  flex: 1;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #f1f5f9;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-right: 1px solid #d1d5db;
+}
+.sidebar a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.sidebar a:hover {
+  background-color: #e5e7eb;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
